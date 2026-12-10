@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.7
+
+- Fixed the white placard ingredient and conditional loading for TFMG distillation recipes.
+- Preserved AeroCopycats physics for available blocks while allowing missing Copycats blocks.
+- Fixed WorldEdit's conversion of supported modded facing values.
+- Made pack compatibility fixes available on dedicated servers.
+
 ## 1.0.6
 
 ### Fixed

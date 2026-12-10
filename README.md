@@ -1,6 +1,6 @@
 # PhysAero Config
 
-A small client-side mod made for the **[Create: Physics And Aeronautics](https://modrinth.com/modpack/create-physics-and-aeronautics)** modpack.
+A setup and compatibility mod made for the **[Create: Physics And Aeronautics](https://modrinth.com/modpack/create-physics-and-aeronautics)** modpack.
 
 It handles a few setup options that are annoying to configure manually, mainly the FancyMenu intro and which account system the pack should use.
 
@@ -19,5 +19,9 @@ The mod doesn't delete or modify the mod files themselves. It only renames them 
 
 * Minecraft **1.21.1**
 * **NeoForge**
-* Client-side
+* The setup wizard runs on the client. Compatibility fixes run in singleplayer and on dedicated servers.
 * **YACL** — Optional
+
+### Compatibility patches
+
+The built-in data pack repairs Create Deco's white placard recipe, loads the Create Addon Compatibility distillation recipes only when TFMG is installed, and allows AeroCopycats physics selectors to reference optional blocks. A WorldEdit adapter handles modded facing enums during block-state conversion. Recheck the overrides when updating Create Deco, Create Addon Compatibility, AeroCopycats, or WorldEdit.

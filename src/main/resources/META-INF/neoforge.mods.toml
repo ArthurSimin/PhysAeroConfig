@@ -8,18 +8,21 @@ version="${mod_version}"
 displayName="PhysAero Config"
 logoFile="icon.png"
 authors="PhysAero"
-description="First-launch setup wizard and configuration mod for Minecraft modpacks."
+description="First-launch setup wizard and compatibility fixes for PhysAero modpacks."
 displayTest="NONE"
 
 [[mixins]]
 config="physaeroconfig.mixins.json"
+
+[[mixins]]
+config="physaeroconfig.compat.mixins.json"
 
 [[dependencies.physaeroconfig]]
     modId="neoforge"
     type="required"
     versionRange="[21.1.0,)"
     ordering="NONE"
-    side="CLIENT"
+    side="BOTH"
 
 [[dependencies.physaeroconfig]]
     modId="fancymenu"
@@ -33,4 +36,4 @@ config="physaeroconfig.mixins.json"
     type="required"
     versionRange="[1.21.1,1.22)"
     ordering="NONE"
-    side="CLIENT"
+    side="BOTH"

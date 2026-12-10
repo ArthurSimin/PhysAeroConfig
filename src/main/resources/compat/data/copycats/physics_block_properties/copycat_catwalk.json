@@ -1,0 +1,7 @@
+{
+  "selector": "#physaeroconfig:compat/copycat_catwalk",
+  "priority": 1000,
+  "properties": {
+    "sable:mass": 0.25
+  }
+}
